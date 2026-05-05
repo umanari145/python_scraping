@@ -1,0 +1,53 @@
+.git
+.gitignore
+.github
+.vscode
+.idea
+.cursor
+
+# Python
+__pycache__
+*.py[cod]
+*$py.class
+*.so
+.Python
+.pytest_cache
+.mypy_cache
+.ruff_cache
+.coverage
+htmlcov
+.tox
+.venv
+venv
+env
+ENV
+
+# uv
+.uv-cache
+
+# 出力物
+data
+logs
+notebooks
+*.log
+*.csv
+*.parquet
+*.json
+!pyproject.toml
+!package.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker
+docker-compose.override.yml
+
+# 環境変数（secret 防止）
+.env
+.env.*
+!.env.example
+
+# その他
+README.md
+*.md

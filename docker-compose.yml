@@ -1,0 +1,19 @@
+services:
+  scraper:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: python-scraping:latest
+    container_name: python-scraping
+    init: true
+    tty: true
+    stdin_open: true
+    environment:
+      - TZ=Asia/Tokyo
+      - PYTHONUNBUFFERED=1
+    volumes:
+      - ./src:/app/src
+      - ./data:/app/data
+    working_dir: /app
+    # 常駐させて exec で入れるようにする（スクリプトは exec で都度実行）
+    command: ["sleep", "infinity"]
