@@ -1,14 +1,14 @@
 # python_scraping
 
 
-##uvについて
+## uvについて
 ```
 uv は Python のパッケージ管理を「爆速」かつ「シンプル」にしてくれる、新世代のオールインワンツールです。
 ```
 
 project.toml
 ```
-このプロジェクトに必要な情報を 1 つにまとめた設計図」 
+このプロジェクトに必要な情報を 1 つにまとめた設計図
 
 ```
 ```
@@ -26,7 +26,5 @@ dependencies = [
     "lxml>=5.3.0",
 ]
 ```
-
-
 
 https://qiita.com/s_tsuchida/items/8849d3a47119d1a8c4cd
